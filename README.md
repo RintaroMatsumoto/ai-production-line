@@ -12,7 +12,7 @@ ComfyUI（Docker）による画像・動画生成、音声合成、レンダリ�
 [![Dependencies](https://img.shields.io/badge/runtime%20deps-none-success)](requirements.txt)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-[English README](README.en.md) · [アーキテクチャ](docs/01-architecture.md) · [生成基盤](docs/03-video-pipeline.md) · [配信レイヤ](docs/07-website.md) · [BI](docs/08-bi-dashboard.md) · [会話記憶RAG](docs/09-conversation-memory-rag.md) · [判断レイヤ](docs/10-decision-gate.md) · [実測値](docs/05-benchmarks.md)
+[English README](README.en.md) · [アーキテクチャ](docs/01-architecture.md) · [生成基盤](docs/03-video-pipeline.md) · [配信レイヤ](docs/07-website.md) · [BI](docs/08-bi-dashboard.md) · [会話記憶RAG](docs/09-conversation-memory-rag.md) · [判断レイヤ](docs/10-decision-gate.md) · [実測値](docs/05-benchmarks.md) · [最近の研究](docs/11-recent-research.md)
 
 > **作った人**：松本 倫太郎。陸上自衛隊で22年間、通信インフラと戦闘シミュレーションシステムの開発に従事。IT実務24年。
 
@@ -214,7 +214,8 @@ flowchart TB
 │   ├── 07-website.md           配信レイヤ（SPA + PWA）
 │   ├── 08-bi-dashboard.md      ローカルBI
 │   ├── 09-conversation-memory-rag.md  会話記憶RAG（設計・数値・制約）
-│   └── 10-decision-gate.md     判断モデルによる推論強度の選択
+│   ├── 10-decision-gate.md     判断モデルによる推論強度の選択
+│   └── 11-recent-research.md  最近の研究ノート（探索とローカル推論）
 ├── src/
 │   ├── pipeline/
 │   │   ├── lines.py            ステートレスなライン実行
